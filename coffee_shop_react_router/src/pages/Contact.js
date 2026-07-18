@@ -29,6 +29,20 @@ const Contact = () => {
       <p>Email: aravind@coffeecafe.com</p>
       <p>Phone: +91 9344186679</p>
 
+      {/* Google Map Embed */}
+      <div className="map-container">
+        <iframe
+          title="Coffee Cafe Location"
+          src="https://www.google.com/maps?q=MM+Colony+Road,+Kaveri+Nagar,+Villapuram,+Madurai+-+12&output=embed"
+          width="100%"
+          height="300"
+          style={{ border: 0 }}
+          allowFullScreen=""
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+
       <form onSubmit={handleSubmit} className="contact-form">
         <div className="form-group">
           <label>Name:</label>

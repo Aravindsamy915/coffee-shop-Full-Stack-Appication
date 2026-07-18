@@ -44,7 +44,7 @@ const Home = () => {
 
   return (
     <div className="home-container">
-      <h1>Welcome to Aravind Coffee Cafe</h1>
+      <h1>Welcome to Aravind Cafe</h1>
       <p>Experience the best coffee in town!</p>
 
       <div className="login-form">

@@ -10,8 +10,7 @@
 .confirm-btn {
   display: block;
   width: 100%;
-  max-width: 600px;
-  margin: 15px auto;
+  margin: 15px 0;
   padding: 12px;
   background-color: #4CAF50; /* green */
   color: white;
@@ -24,4 +23,12 @@
 
 .confirm-btn:hover {
   background-color: #45a049; /* darker green */
+}
+
+.order-image {
+  max-width: 300px;
+  width: 100%;
+  border-radius: 8px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }

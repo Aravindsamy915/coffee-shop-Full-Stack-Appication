@@ -26,7 +26,7 @@ export default function Menu() {
 
   return (
     <div className="menu-container">
-      <h1> Aravind Coffee Cafe Menu </h1>
+      <h1> Aravind Cafe Menu </h1>
       <div className="coffee-grid">
         {coffees.map((c) => (
           <div key={c._id} className="coffee-card">
