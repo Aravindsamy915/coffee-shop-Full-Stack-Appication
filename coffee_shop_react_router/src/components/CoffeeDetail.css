@@ -1,0 +1,35 @@
+.coffee-detail-container {
+  text-align: center;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f0e6; /* light coffee cream */
+  min-height: 100vh; /* make it cover full page */
+}
+
+.order-btn {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 15px auto;
+  padding: 12px;
+  background-color: #6f4e37; /* coffee brown */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.back-btn {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 15px auto;
+  padding: 12px;
+  background-color: #d2691e; /* orange brown */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
