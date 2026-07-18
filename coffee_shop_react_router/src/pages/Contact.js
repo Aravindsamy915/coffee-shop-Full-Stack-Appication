@@ -27,7 +27,7 @@ const Contact = () => {
       <h1>Contact Us</h1>
       <p>Address: MM Colony Road, Kaveri Nagar, Villapuram, Madurai - 12.</p>
       <p>Email: aravind@coffeecafe.com</p>
-      <p>Phone: +91 9344186675</p>
+      <p>Phone: +91 9344186679</p>
 
       <form onSubmit={handleSubmit} className="contact-form">
         <div className="form-group">
